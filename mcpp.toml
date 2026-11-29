@@ -10,7 +10,7 @@ repo        = "https://github.com/HuxerUI/Lib-Interaction"
 [package.metadata.huxerui]
 library   = "HuxerUI::Interaction"
 name      = "interaction"
-id        = "org.huxerui.interaction"
+id        = "org.huxerui.lib.interaction"
 namespace = "huxerui::interaction"
 
 [dependencies]
